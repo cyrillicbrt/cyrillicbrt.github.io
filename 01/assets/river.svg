@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 270" width="540" height="270">
+  <title>Набережная · 12 км</title>
+  <rect width="540" height="270" fill="#f3f6f1"/>
+  <g stroke="#d6e0d7" fill="none"><path d="M30 0v270"/><path d="M70 0v270"/><path d="M110 0v270"/><path d="M150 0v270"/><path d="M190 0v270"/><path d="M230 0v270"/><path d="M270 0v270"/><path d="M310 0v270"/><path d="M350 0v270"/><path d="M390 0v270"/><path d="M430 0v270"/><path d="M470 0v270"/><path d="M510 0v270"/><path d="M0 20h540"/><path d="M0 60h540"/><path d="M0 100h540"/><path d="M0 140h540"/><path d="M0 180h540"/><path d="M0 220h540"/><path d="M0 260h540"/></g>
+  <polyline points="80,182 155,182 203,125 288,125 345,66 440,66 440,130 330,192 258,192 205,226 80,226 80,182" fill="none" stroke="#2855be" stroke-width="9" stroke-linejoin="round"/>
+  <circle cx="80" cy="182" r="11" fill="white" stroke="#2855be" stroke-width="6"/>
+  <text x="509" y="38" font-family="sans-serif" font-weight="bold" font-size="21" fill="#2855be" text-anchor="end">12 км</text>
+</svg>

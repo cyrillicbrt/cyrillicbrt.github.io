@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 270" width="540" height="270">
+  <title>Парк · 5 км</title>
+  <rect width="540" height="270" fill="#f3f6f1"/>
+  <g stroke="#d6e0d7" fill="none"><path d="M30 0v270"/><path d="M70 0v270"/><path d="M110 0v270"/><path d="M150 0v270"/><path d="M190 0v270"/><path d="M230 0v270"/><path d="M270 0v270"/><path d="M310 0v270"/><path d="M350 0v270"/><path d="M390 0v270"/><path d="M430 0v270"/><path d="M470 0v270"/><path d="M510 0v270"/><path d="M0 20h540"/><path d="M0 60h540"/><path d="M0 100h540"/><path d="M0 140h540"/><path d="M0 180h540"/><path d="M0 220h540"/><path d="M0 260h540"/></g>
+  <polyline points="90,180 90,78 265,78 265,125 430,125 430,215 175,215 175,180 90,180" fill="none" stroke="#087b60" stroke-width="9" stroke-linejoin="round"/>
+  <circle cx="90" cy="180" r="11" fill="white" stroke="#087b60" stroke-width="6"/>
+  <text x="509" y="38" font-family="sans-serif" font-weight="bold" font-size="21" fill="#087b60" text-anchor="end">5 км</text>
+</svg>

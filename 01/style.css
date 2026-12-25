@@ -1,0 +1,68 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #fff9eb;
+  color: #113d35;
+  font: 17px/1.45 Arial, sans-serif;
+}
+
+.wrap {
+  width: min(1120px, 100% - 40px);
+  margin: auto;
+}
+
+a { color: inherit; text-underline-offset: 4px; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 4px solid #9140db; outline-offset: 3px; }
+img { max-width: 100%; height: auto; }
+h1, h2, h3 { line-height: 1.08; letter-spacing: -0.04em; }
+h3 { font-size: 1.5rem; margin: 0; }
+
+body { width: min(960px, 100% - 40px); margin: 32px auto; }
+nav { display: flex; flex-wrap: wrap; gap: 16px; }
+article { display: inline-block; vertical-align: top; margin-right: 20px; max-width: 100%; }
+/* Расписание и запись */
+.booking {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 5%;
+  margin-top: 24px;
+}
+
+table { border-collapse: collapse; width: 100%; }
+caption { font-size: 1.4rem; font-weight: bold; text-align: left; }
+th, td { padding: 14px 4px; text-align: left; border-bottom: 1px solid #97ada4; }
+form { display: grid; gap: 6px; min-width: 0; }
+input, select, button { font: inherit; color: inherit; }
+input:not([type="radio"]), select {
+  min-width: 0;
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #53766e;
+  border-radius: 7px;
+  margin-bottom: 4px;
+  background: white;
+}
+
+fieldset { border: 0; padding: 0; margin: 4px 0 12px; }
+fieldset label { margin-right: 20px; }
+input[type="radio"] { accent-color: #113d35; }
+.button, button {
+  display: inline-block;
+  background: #ff602f;
+  color: #151f1d;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 32px;
+  padding: 15px 26px;
+  border: 0;
+  cursor: pointer;
+}
+.button:hover, button:hover { background: #ff8757; }
+
+@media (max-width: 760px) {
+  .booking { grid-template-columns: 1fr; gap: 30px; }
+  table { font-size: 0.94rem; }
+}

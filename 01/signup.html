@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Запись на заезд — ВелоДень</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="routes/index.html">Все маршруты</a>
+      <a href="signup.html">Запись</a>
+      <a href="../index.html#routes">К фестивалю</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Запись на заезд</h1>
+    <p>Это учебная форма. Используйте вымышленные данные.</p>
+    <div class="booking">
+      <table>
+        <caption>Расписание заездов</caption>
+        <thead>
+          <tr><th scope="col">Маршрут</th><th scope="col">Длина</th><th scope="col">Старт</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Парк</th><td>5 км</td><td>10:00</td></tr>
+          <tr><th scope="row">Набережная</th><td>12 км</td><td>11:00</td></tr>
+          <tr><th scope="row">Холмы</th><td>24 км</td><td>12:30</td></tr>
+        </tbody>
+      </table>
+
+      <form method="get" action="signup.html">
+        <label for="rider">Имя</label>
+        <input id="rider" name="rider" minlength="2" maxlength="40" required>
+
+        <label for="email">Почта</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="route">Маршрут</label>
+        <select id="route" name="route" required>
+          <option value="">Выберите маршрут</option>
+          <option value="park">Парк</option>
+          <option value="river">Набережная</option>
+          <option value="hills">Холмы</option>
+        </select>
+
+        <label for="count">Участники (от 1 до 4)</label>
+        <input type="number" id="count" name="count" min="1" max="4" step="1" required>
+
+        <fieldset>
+          <legend>Нужен прокат?</legend>
+          <input type="radio" id="yes" name="rental" value="yes" required>
+          <label for="yes">Да</label>
+          <input type="radio" id="no" name="rental" value="no" required>
+          <label for="no">Нет</label>
+        </fieldset>
+        <button type="submit">Записаться</button>
+      </form>
+    </div>
+  </main>
+</body>
+</html>

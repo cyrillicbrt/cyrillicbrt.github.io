@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ВелоДень — Городской велофестиваль</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <nav class="wrap">
+      <a class="brand" href="#top">ВелоДень</a>
+      <a href="#routes">Маршруты</a>
+      <a href="#program">Программа</a>
+      <a href="#map">Площадка</a>
+      <a href="#signup">Запись</a>
+    </nav>
+  </header>
+  <main>
+    <section class="cover">
+      <div class="wrap hero">
+        <div>
+          <p class="tag">14 июня · Городской велофестиваль</p>
+          <h1>ВелоДень</h1>
+          <p>Стартовая площадь у городского парка</p>
+          <a class="button" href="#signup">Записаться на заезд</a>
+        </div>
+        <img src="bike.svg" alt="">
+      </div>
+    </section>
+
+    <section id="routes">
+      <div class="wrap">
+        <h2>Маршруты</h2>
+        <div class="cards">
+          <article>
+            <img src="01/assets/park.svg" alt="Короткое кольцо по широким дорожкам парка">
+            <h3>Парк</h3>
+            <p>5 км · Старт в 10:00</p>
+            <a href="01/routes/detail/park.html">Подробнее о маршруте →</a>
+          </article>
+          <article>
+            <img src="01/assets/river.svg" alt="Путь от причала к маяку и обратно через сквер">
+            <h3>Набережная</h3>
+            <p>12 км · Старт в 11:00</p>
+            <a href="01/routes/detail/river.html">Подробнее о маршруте →</a>
+          </article>
+          <article>
+            <img src="01/assets/hills.svg" alt="Кольцо с тремя подъёмами и остановкой у смотровой площадки">
+            <h3>Холмы</h3>
+            <p>24 км · Старт в 12:30</p>
+            <a href="01/routes/detail/hills.html">Подробнее о маршруте →</a>
+          </article>
+        </div>
+        <p class="tip"><strong>Первый заезд?</strong> Выберите «Парк». На пяти километрах всего один короткий подъём, а на широких дорожках удобно держать свой темп.</p>
+      </div>
+    </section>
+
+    <section id="program">
+      <div class="wrap">
+        <h2>Программа на 14 июня</h2>
+        <div class="events" tabindex="0" role="region" aria-label="Лента событий">
+          <article>
+            <time datetime="09:00">09:00</time>
+            <h3>Регистрация</h3>
+            <p>Площадь</p>
+          </article>
+          <article>
+            <time datetime="09:30">09:30</time>
+            <h3>Разминка</h3>
+            <p>Сцена</p>
+          </article>
+          <article>
+            <time datetime="10:00">10:00</time>
+            <h3>Первый старт</h3>
+            <p>Арка</p>
+          </article>
+          <article>
+            <time datetime="14:00">14:00</time>
+            <h3>Награждение</h3>
+            <p>Сцена</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="map">
+      <div class="wrap">
+        <h2>Карта площадки</h2>
+        <div class="zones">
+          <article class="start">
+            <h3>Старт</h3>
+            <p>Сбор у арки за 15 минут до заезда.</p>
+          </article>
+          <article class="rent">
+            <h3>Прокат</h3>
+            <p>Выдача велосипедов с 09:00.</p>
+          </article>
+          <article class="water">
+            <h3>Вода</h3>
+            <p>Наполните свою флягу.</p>
+          </article>
+          <article class="repair">
+            <h3>Ремонт</h3>
+            <p>Здесь можно подкачать шины.</p>
+          </article>
+          <article class="stage">
+            <h3>Сцена</h3>
+            <p>Разминка в 09:30 и награждение в 14:00.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="signup">
+      <div class="wrap">
+        <h2>Запись на заезд</h2>
+        <p>Учебная форма. Используйте вымышленные данные.</p>
+        <div class="booking">
+          <table>
+            <caption>Расписание заездов</caption>
+            <thead>
+              <tr><th scope="col">Маршрут</th><th scope="col">Длина</th><th scope="col">Старт</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Парк</th><td>5 км</td><td>10:00</td></tr>
+              <tr><th scope="row">Набережная</th><td>12 км</td><td>11:00</td></tr>
+              <tr><th scope="row">Холмы</th><td>24 км</td><td>12:30</td></tr>
+            </tbody>
+          </table>
+
+          <form method="get" action="index.html#signup">
+            <label for="rider">Имя</label>
+            <input id="rider" name="rider" minlength="2" maxlength="40" required>
+
+            <label for="email">Почта</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="route">Маршрут</label>
+            <select id="route" name="route" required>
+              <option value="">Выберите маршрут</option>
+              <option value="park">Парк</option>
+              <option value="river">Набережная</option>
+              <option value="hills">Холмы</option>
+            </select>
+
+            <label for="count">Участники (от 1 до 4)</label>
+            <input type="number" id="count" name="count" min="1" max="4" step="1" required>
+
+            <fieldset>
+              <legend>Нужен прокат?</legend>
+              <input type="radio" id="yes" name="rental" value="yes" required>
+              <label for="yes">Да</label>
+              <input type="radio" id="no" name="rental" value="no" required>
+              <label for="no">Нет</label>
+            </fieldset>
+            <button type="submit">Записаться</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <strong>ВелоДень · 14 июня</strong>
+    <a href="#top">Наверх ↑</a>
+  </footer>
+</body>
+</html>
